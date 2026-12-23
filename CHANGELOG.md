@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2
+- Declares the same startup events as other DSK apps, to help HyperOS autostart.
+
 ## 1.0.0
 - First release.
 - Gesture zones over the navigation bar: recents, home, back and both empty ends.
