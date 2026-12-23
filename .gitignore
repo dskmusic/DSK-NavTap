@@ -1,0 +1,41 @@
+# Secrets and local configuration (never upload)
+local.properties
+keystore.properties
+*.keystore
+*.jks
+*.p12
+.env
+
+# Backups and personal files
+.backups/
+.backup/
+*.pyw
+*.zip
+*.rar
+*.7z
+*.lnk
+.claude/
+.serena/
+CONTEXTO.md
+
+# Personal scripts (gradlew.bat is uploaded)
+subir_cambios.bat
+compilar_*.bat
+
+# Android Studio / Gradle / build
+*.iml
+.idea/
+.gradle/
+.kotlin/
+build/
+app/build/
+app/release/
+captures/
+*.apk
+*.aab
+*.log
+
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
