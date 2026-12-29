@@ -39,7 +39,7 @@ jump between their last two apps. DSK NavTap fills that gap.
 - **Your look:** colour, shape, size, opacity and position, for all buttons or each one.
 - **Quick settings tiles:** pause NavTap, wireless debugging, developer options.
 - English and Spanish. Light, dark and OLED themes.
-- Hides itself in landscape, full screen and on the lock screen.
+- Hides itself in landscape, full screen, on the lock screen and while an app is pinned.
 
 ## Install
 

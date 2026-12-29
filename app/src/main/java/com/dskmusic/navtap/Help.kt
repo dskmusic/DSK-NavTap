@@ -41,8 +41,8 @@ fun helpSections(): List<Pair<String, String>> = listOf(
             "opacidad en todos los botones o en uno solo, o escóndelas todas: los gestos siguen funcionando.",
     ),
     tr("When it hides", "Cuándo se oculta") to tr(
-        "In landscape, in full screen apps and on the lock screen.",
-        "En horizontal, en apps a pantalla completa y en la pantalla de bloqueo.",
+        "In landscape, in full screen apps, on the lock screen and while an app is pinned.",
+        "En horizontal, en apps a pantalla completa, en la pantalla de bloqueo y con una app fijada.",
     ),
     tr("What NavTap can see", "Qué puede ver NavTap") to tr(
         "The only screen content it reads is the recents screen, to skip apps you have closed. " +

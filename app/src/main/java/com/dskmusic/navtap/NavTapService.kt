@@ -1,6 +1,7 @@
 package com.dskmusic.navtap
 
 import android.accessibilityservice.AccessibilityService
+import android.app.ActivityManager
 import android.app.KeyguardManager
 import android.app.usage.UsageEvents
 import android.app.usage.UsageStatsManager
@@ -125,7 +126,9 @@ class NavTapService : AccessibilityService() {
         val metrics = getSystemService(WindowManager::class.java).currentWindowMetrics
         return !settings.enabled || metrics.bounds.width() > metrics.bounds.height() ||
             !metrics.windowInsets.isVisible(WindowInsets.Type.navigationBars()) ||
-            getSystemService(KeyguardManager::class.java).isKeyguardLocked
+            getSystemService(KeyguardManager::class.java).isKeyguardLocked ||
+            // Pinned app: unpinning is holding Back + Recents, which our zones would swallow.
+            getSystemService(ActivityManager::class.java).lockTaskModeState != ActivityManager.LOCK_TASK_MODE_NONE
     }
 
     /** Adds, moves, hides and removes the zone windows to match the options and the screen. */

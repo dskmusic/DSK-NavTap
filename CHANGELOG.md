@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.3
+- Gets out of the way while an app is pinned, so holding Back + Recents unpins it again.
+
 ## 1.0.2
 - Declares the same startup events as other DSK apps, to help HyperOS autostart.
 

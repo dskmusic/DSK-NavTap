@@ -39,7 +39,7 @@ de saltar entre las dos últimas apps. DSK NavTap cubre ese hueco.
 - **A tu gusto:** color, forma, tamaño, opacidad y posición, para todos los botones o cada uno.
 - **Botones de ajustes rápidos:** pausar NavTap, depuración WiFi y opciones de desarrollador.
 - Español e inglés. Temas claro, oscuro y OLED.
-- Se oculta en horizontal, a pantalla completa y en la pantalla de bloqueo.
+- Se oculta en horizontal, a pantalla completa, en la pantalla de bloqueo y con una app fijada.
 
 ## Instalación
 
